@@ -1,0 +1,32 @@
+{
+  "name": "AquaMarket Daily Instagram",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "cronExpression", "expression": "0 9 * * *" }] }
+      },
+      "id": "a165340d-fc64-4cf2-9795-12ddc18f42d3",
+      "name": "Daily at 9 AM IST",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "command": "node --env-file=/workspace/automation/.env /workspace/automation/daily-post.mjs --publish"
+      },
+      "id": "2b36faa9-82b2-4f97-ba34-11b822bbc798",
+      "name": "Generate and publish one product",
+      "type": "n8n-nodes-base.executeCommand",
+      "typeVersion": 1,
+      "position": [260, 0]
+    }
+  ],
+  "connections": {
+    "Daily at 9 AM IST": {
+      "main": [[{ "node": "Generate and publish one product", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": false,
+  "settings": { "timezone": "Asia/Kolkata", "executionOrder": "v1" }
+}

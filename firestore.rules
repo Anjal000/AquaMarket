@@ -1,0 +1,11 @@
+rules_version = '2';
+service cloud.firestore { match /databases/{database}/documents {
+function signed(){return request.auth != null;}
+function me(){return get(/databases/$(database)/documents/users/$(request.auth.uid)).data;}
+function admin(){return signed() && me().role == 'admin';}
+match /users/{uid}{ allow read: if signed() && (request.auth.uid == uid || admin()); allow create: if signed() && request.auth.uid == uid && request.resource.data.keys().hasOnly(['email','role','approved']) && ((request.resource.data.role == 'customer' && request.resource.data.approved == true)||(request.resource.data.role == 'dealer' && request.resource.data.approved == false)); allow update: if admin() || (signed() && request.auth.uid == uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['phone','fcmToken']) && (!request.resource.data.keys().hasAny(['phone']) || request.resource.data.phone is string) && (!request.resource.data.keys().hasAny(['fcmToken']) || request.resource.data.fcmToken is string)); }
+match /products/{id}{allow read: if signed(); allow write: if admin();}
+match /orders/{id}{allow read: if signed() && (resource.data.uid == request.auth.uid || admin()); allow create: if signed() && me().approved == true && request.resource.data.uid == request.auth.uid && request.resource.data.status == 'placed' && request.resource.data.paymentStatus == 'unpaid'; allow update: if admin() && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);}
+match /services/{id}{allow read: if signed() && (resource.data.uid == request.auth.uid || admin()); allow create: if signed() && request.resource.data.uid == request.auth.uid && request.resource.data.status == 'open'; allow update: if admin();}
+match /notifications/{id}{allow read: if signed() && (resource.data.uid == request.auth.uid || admin()); allow write: if false;}
+}}

@@ -1,0 +1,18 @@
+services:
+  n8n:
+    image: docker.n8n.io/n8nio/n8n:2.45.0
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5678:5678"
+    environment:
+      TZ: Asia/Kolkata
+      GENERIC_TIMEZONE: Asia/Kolkata
+      NODES_EXCLUDE: '["n8n-nodes-base.localFileTrigger"]'
+      N8N_CONCURRENCY_PRODUCTION_LIMIT: "1"
+    volumes:
+      - n8n-data:/home/node/.n8n
+      - .:/workspace/automation
+      - ../shared/products.json:/workspace/shared/products.json:ro
+
+volumes:
+  n8n-data:

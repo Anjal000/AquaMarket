@@ -1,0 +1,402 @@
+[
+  {
+    "id": "p01",
+    "name": "RO Purifier",
+    "category": "Purifier",
+    "price": 4000,
+    "wholesale": 3000,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471054/p2lnzbk0spfcl0vyvkgj.jpg"
+  },
+  {
+    "id": "p02",
+    "name": "UV Purifier",
+    "category": "Purifier",
+    "price": 4400,
+    "wholesale": 3300,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471055/qkdc0gg4kbf2pzynk1gm.jpg"
+  },
+  {
+    "id": "p03",
+    "name": "UF Purifier",
+    "category": "Purifier",
+    "price": 4800,
+    "wholesale": 3600,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471055/g9wlnl0b4812rdoco4j9.jpg"
+  },
+  {
+    "id": "p04",
+    "name": "RO + UV Purifier",
+    "category": "Purifier",
+    "price": 5200,
+    "wholesale": 3900,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471055/d660wogdntkxylrmucj1.jpg"
+  },
+  {
+    "id": "p05",
+    "name": "Alkaline Purifier",
+    "category": "Purifier",
+    "price": 5600,
+    "wholesale": 4200,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471056/p3odal2sdwgawt6mp3tg.jpg"
+  },
+  {
+    "id": "p06",
+    "name": "Copper Purifier",
+    "category": "Purifier",
+    "price": 6000,
+    "wholesale": 4500,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471057/qepmnov7fj3su8by4d2z.jpg"
+  },
+  {
+    "id": "p07",
+    "name": "Gravity Purifier",
+    "category": "Purifier",
+    "price": 6400,
+    "wholesale": 4800,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471056/lh5orvtd1zxmhfychtlr.jpg"
+  },
+  {
+    "id": "p08",
+    "name": "Under-sink Purifier",
+    "category": "Purifier",
+    "price": 6800,
+    "wholesale": 5100,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471056/e2akmujvemhftynqgiq6.jpg"
+  },
+  {
+    "id": "p09",
+    "name": "Countertop Purifier",
+    "category": "Purifier",
+    "price": 7200,
+    "wholesale": 5400,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471058/y2vvkfkxkjqq8jg05ar1.jpg"
+  },
+  {
+    "id": "p10",
+    "name": "Commercial RO Purifier",
+    "category": "Purifier",
+    "price": 7600,
+    "wholesale": 5700,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471058/ove115pybsntibizzlhj.jpg"
+  },
+  {
+    "id": "p11",
+    "name": "Top load Dispenser",
+    "category": "Dispenser",
+    "price": 2500,
+    "wholesale": 1875,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471058/ibqfddxwhfhzzkblsdt0.jpg"
+  },
+  {
+    "id": "p12",
+    "name": "Bottom load Dispenser",
+    "category": "Dispenser",
+    "price": 2750,
+    "wholesale": 2062,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471058/miptyjeir7j6xzspmmii.jpg"
+  },
+  {
+    "id": "p13",
+    "name": "Hot & cold Dispenser",
+    "category": "Dispenser",
+    "price": 3000,
+    "wholesale": 2250,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471059/prrggg93qd7bfrodnixf.jpg"
+  },
+  {
+    "id": "p14",
+    "name": "Tabletop Dispenser",
+    "category": "Dispenser",
+    "price": 3250,
+    "wholesale": 2438,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471059/jc2j5nwawauaj5hp4bsb.jpg"
+  },
+  {
+    "id": "p15",
+    "name": "Floor standing Dispenser",
+    "category": "Dispenser",
+    "price": 3500,
+    "wholesale": 2625,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471059/qviighzfdex895r1rzuf.jpg"
+  },
+  {
+    "id": "p16",
+    "name": "Touchless Dispenser",
+    "category": "Dispenser",
+    "price": 3750,
+    "wholesale": 2812,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471059/e38fcnmmfmxoqnge58lu.jpg"
+  },
+  {
+    "id": "p17",
+    "name": "Compact Dispenser",
+    "category": "Dispenser",
+    "price": 4000,
+    "wholesale": 3000,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471060/neyog9ya3qo0jykohyea.jpg"
+  },
+  {
+    "id": "p18",
+    "name": "Stainless steel Dispenser",
+    "category": "Dispenser",
+    "price": 4250,
+    "wholesale": 3188,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471060/ape8qoex3bjthsepe8ri.jpg"
+  },
+  {
+    "id": "p19",
+    "name": "Room temperature Dispenser",
+    "category": "Dispenser",
+    "price": 4500,
+    "wholesale": 3375,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471060/rtyjo2dr6rbmkprfneb9.jpg"
+  },
+  {
+    "id": "p20",
+    "name": "Direct connect Dispenser",
+    "category": "Dispenser",
+    "price": 4750,
+    "wholesale": 3562,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471060/ogmtii1znexkgggunlmt.jpg"
+  },
+  {
+    "id": "p21",
+    "name": "Booster 24V Pump",
+    "category": "Pump",
+    "price": 800,
+    "wholesale": 600,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471061/nmirfouvvsqlcv5cvxmn.jpg"
+  },
+  {
+    "id": "p22",
+    "name": "Booster 36V Pump",
+    "category": "Pump",
+    "price": 880,
+    "wholesale": 660,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471062/z78ijiw6rwlmde0z0qg9.jpg"
+  },
+  {
+    "id": "p23",
+    "name": "Diaphragm Pump",
+    "category": "Pump",
+    "price": 960,
+    "wholesale": 720,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471062/v8y3cltztszfdj2drwh7.jpg"
+  },
+  {
+    "id": "p24",
+    "name": "Submersible Pump",
+    "category": "Pump",
+    "price": 1040,
+    "wholesale": 780,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471062/nnp4xmb7csoptje3lwvx.jpg"
+  },
+  {
+    "id": "p25",
+    "name": "Pressure Pump",
+    "category": "Pump",
+    "price": 1120,
+    "wholesale": 840,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471063/chutiajmbdipzgv0mhve.jpg"
+  },
+  {
+    "id": "p26",
+    "name": "Transfer Pump",
+    "category": "Pump",
+    "price": 1200,
+    "wholesale": 900,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471063/of7olkqktcppuddlei7v.jpg"
+  },
+  {
+    "id": "p27",
+    "name": "Self priming Pump",
+    "category": "Pump",
+    "price": 1280,
+    "wholesale": 960,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471063/gkt4fbpyco9ew2krigqa.jpg"
+  },
+  {
+    "id": "p28",
+    "name": "DC mini Pump",
+    "category": "Pump",
+    "price": 1360,
+    "wholesale": 1020,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471063/lch5osoz2o11flkm049y.jpg"
+  },
+  {
+    "id": "p29",
+    "name": "Permeate Pump",
+    "category": "Pump",
+    "price": 1440,
+    "wholesale": 1080,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471064/taqf6xw2fnyragegyt1k.jpg"
+  },
+  {
+    "id": "p30",
+    "name": "High flow Pump",
+    "category": "Pump",
+    "price": 1520,
+    "wholesale": 1140,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471064/v753dcjpycjtqjerzxsz.jpg"
+  },
+  {
+    "id": "p31",
+    "name": "Sediment 5 micron Filter",
+    "category": "Filter",
+    "price": 250,
+    "wholesale": 188,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471064/g5yurhxwdjarpmulxfjs.jpg"
+  },
+  {
+    "id": "p32",
+    "name": "Sediment 1 micron Filter",
+    "category": "Filter",
+    "price": 300,
+    "wholesale": 225,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471064/kv2ntnj2utwxhyfk4xu5.jpg"
+  },
+  {
+    "id": "p33",
+    "name": "Activated carbon Filter",
+    "category": "Filter",
+    "price": 350,
+    "wholesale": 262,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471065/cjds6whdbuenqzonga2i.jpg"
+  },
+  {
+    "id": "p34",
+    "name": "Carbon block Filter",
+    "category": "Filter",
+    "price": 400,
+    "wholesale": 300,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471065/nykgiwtwsvscg7vz765n.jpg"
+  },
+  {
+    "id": "p35",
+    "name": "RO membrane 75 GPD Filter",
+    "category": "Filter",
+    "price": 450,
+    "wholesale": 338,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471065/t3t3jvxxlbtkm8ybmcxm.jpg"
+  },
+  {
+    "id": "p36",
+    "name": "RO membrane 100 GPD Filter",
+    "category": "Filter",
+    "price": 500,
+    "wholesale": 375,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471065/vcrfknxjipf2cdwdzqx2.jpg"
+  },
+  {
+    "id": "p37",
+    "name": "UF membrane Filter",
+    "category": "Filter",
+    "price": 550,
+    "wholesale": 412,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471067/gdfe4rhsciig8jw3qcyo.jpg"
+  },
+  {
+    "id": "p38",
+    "name": "Mineral cartridge Filter",
+    "category": "Filter",
+    "price": 600,
+    "wholesale": 450,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471067/pfi782ksyc8bi19xuchz.jpg"
+  },
+  {
+    "id": "p39",
+    "name": "Post carbon Filter",
+    "category": "Filter",
+    "price": 650,
+    "wholesale": 488,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471067/eno3viktc36szvviwnu5.jpg"
+  },
+  {
+    "id": "p40",
+    "name": "Inline filter Filter",
+    "category": "Filter",
+    "price": 700,
+    "wholesale": 525,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471067/xhko6jmbp67idb9uodrq.jpg"
+  },
+  {
+    "id": "p41",
+    "name": "Faucet Spare",
+    "category": "Spare",
+    "price": 150,
+    "wholesale": 112,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471068/mu4wwzhuuk1amv5qvf2o.jpg"
+  },
+  {
+    "id": "p42",
+    "name": "Solenoid valve Spare",
+    "category": "Spare",
+    "price": 200,
+    "wholesale": 150,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471068/d2gl61ujgg1j0ktzrh2f.jpg"
+  },
+  {
+    "id": "p43",
+    "name": "Float valve Spare",
+    "category": "Spare",
+    "price": 250,
+    "wholesale": 188,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471068/mscxjginq6n4oku1lzd0.jpg"
+  },
+  {
+    "id": "p44",
+    "name": "Pressure switch Spare",
+    "category": "Spare",
+    "price": 300,
+    "wholesale": 225,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471068/f61hw8jrjzzliigh5rb8.jpg"
+  },
+  {
+    "id": "p45",
+    "name": "Flow restrictor Spare",
+    "category": "Spare",
+    "price": 350,
+    "wholesale": 262,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471069/tnd80xi9ssb8tdpl89bf.jpg"
+  },
+  {
+    "id": "p46",
+    "name": "Tubing kit Spare",
+    "category": "Spare",
+    "price": 400,
+    "wholesale": 300,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471069/xho2kdenypzruspa2evi.jpg"
+  },
+  {
+    "id": "p47",
+    "name": "Connector kit Spare",
+    "category": "Spare",
+    "price": 450,
+    "wholesale": 338,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471069/iqlsct9gksutj99aom8o.jpg"
+  },
+  {
+    "id": "p48",
+    "name": "Filter housing Spare",
+    "category": "Spare",
+    "price": 500,
+    "wholesale": 375,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471069/ae31lw5nhdluzoxdwwdj.jpg"
+  },
+  {
+    "id": "p49",
+    "name": "Storage tank Spare",
+    "category": "Spare",
+    "price": 550,
+    "wholesale": 412,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471070/hafyixdnkfcttwqzccop.jpg"
+  },
+  {
+    "id": "p50",
+    "name": "Power adapter Spare",
+    "category": "Spare",
+    "price": 600,
+    "wholesale": 450,
+    "image": "https://res.cloudinary.com/eehtb9vx/image/upload/v1796471071/sfmtzkrfsziwgpihizpz.jpg"
+  }
+]

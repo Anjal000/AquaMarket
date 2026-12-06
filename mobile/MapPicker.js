@@ -1,0 +1,4 @@
+import React from 'react';
+import {Modal,View,Button,Text} from 'react-native';
+import {WebView} from 'react-native-webview';
+export default function MapPicker({visible,onClose,onSelect,base,dark}){return <Modal visible={visible} onRequestClose={onClose}><View style={{flex:1,paddingTop:40,backgroundColor:dark?'#101c23':'#fff'}}><Button title="Close map" onPress={onClose}/>{visible&&base?<WebView source={{uri:base+'/map.html'}} onShouldStartLoadWithRequest={r=>r.url.startsWith(base+'/map.html')} onMessage={e=>{try{const p=JSON.parse(e.nativeEvent.data);if(Number.isFinite(p.latitude)&&Number.isFinite(p.longitude)&&Math.abs(p.latitude)<=90&&Math.abs(p.longitude)<=180){onSelect(p);onClose();}}catch{}}}/>:<Text style={{color:dark?'#e9f5f7':'#123b49'}}>Configure API base first.</Text>}</View></Modal>}

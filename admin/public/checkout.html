@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AquaMarket test checkout</title>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</head>
+<body style="font:18px system-ui;padding:24px;background:#eff7f8">
+  <h1>AquaMarket</h1>
+  <p id="status" role="status">Razorpay test checkout — no real payment.</p>
+  <button id="pay">Open test checkout</button>
+  <button id="retry" hidden>Retry verification</button>
+  <script>
+    const params = new URLSearchParams(location.hash.slice(1));
+    history.replaceState(null, '', location.pathname);
+    const status = document.getElementById('status');
+    const pay = document.getElementById('pay');
+    const retry = document.getElementById('retry');
+    let result;
+
+    async function verify() {
+      retry.disabled = true;
+      status.textContent = 'Verifying test payment…';
+      try {
+        const response = await fetch('/api/shop', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            action: 'verify',
+            id: params.get('id'),
+            session: params.get('session'),
+            ...result,
+          }),
+        });
+        const data = await response.json();
+        if (!response.ok || data.ok !== true) throw new Error(data.error || 'Payment verification failed.');
+
+        status.textContent = 'Test payment verified. Your order is ready in AquaMarket.';
+        retry.hidden = true;
+      } catch (error) {
+        status.textContent = error.message;
+        retry.hidden = false;
+      } finally {
+        retry.disabled = false;
+      }
+    }
+
+    retry.onclick = verify;
+    pay.onclick = () => {
+      const checkout = new Razorpay({
+        key: params.get('key'),
+        order_id: params.get('orderId'),
+        amount: Number(params.get('amount')),
+        currency: 'INR',
+        name: 'AquaMarket TEST',
+        handler: async payment => {
+          result = payment;
+          pay.hidden = true;
+          await verify();
+        },
+      });
+      checkout.open();
+    };
+  </script>
+</body>
+</html>
